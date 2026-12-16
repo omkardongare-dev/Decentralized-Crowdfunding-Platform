@@ -1,0 +1,11 @@
+# Java
+backend/target/
+*.class
+# Node
+node_modules/
+dist/
+.env
+# IDE
+.idea/
+.vscode/
+.DS_Store
